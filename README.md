@@ -1,8 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FORGE — Premium Fitness & Training
 
-## Getting Started
+![FORGE Next.js Template](public/next.svg) <!-- Replace with actual screenshot of the project if available -->
 
-First, run the development server:
+FORGE is a modern, high-performance, and responsive landing page for a premium fitness club, originally designed as an HTML/CSS/JS template and fully refactored into a **Next.js (App Router)** application using purely component-driven React architecture.
+
+## 🚀 Features
+
+- **Component-Driven Architecture:** Entirely modularized with separate React components for maintainability (`Hero`, `Navbar`, `Classes`, `Pricing`, etc.).
+- **Smooth Interactive UI:** 
+  - Dynamic, scroll-responsive Navbar
+  - Custom CSS preloader
+  - Monthly/Annual pricing interactive toggle
+  - Autoplaying Testimonial carousel slider
+- **Next.js Optimized:**
+  - Uses `next/font/google` for optimized loading of **Outfit** and **Inter** fonts.
+  - `next/image` ready for automated image optimization.
+  - Generates static pages for fast load times.
+- **Fully Responsive:** Adapts seamlessly across mobile, tablet, and desktop viewports using modern CSS.
+
+## 🛠 Tech Stack
+
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Library:** [React](https://react.dev/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** Custom CSS (Modularized standard from the original template)
+
+## 📁 Project Structure
+
+```text
+forge/
+├── app/
+│   ├── globals.css      # Core global styles (holds design system vars and rules)
+│   ├── layout.tsx       # Root layout containing fonts and metadata
+│   └── page.tsx         # Main landing page rendering all components
+├── components/          # Reusable UI sections
+│   ├── Preloader.tsx
+│   ├── Navbar.tsx
+│   ├── Hero.tsx
+│   ├── About.tsx
+│   ├── Classes.tsx
+│   ├── Trainers.tsx
+│   ├── Pricing.tsx
+│   ├── Testimonials.tsx
+│   ├── CtaBanner.tsx
+│   ├── Contact.tsx
+│   └── Footer.tsx
+├── public/
+│   └── images/          # Static assets (hero backgrounds, trainer photos, etc.)
+└── package.json
+```
+
+## 💻 Getting Started
+
+First, install the dependencies:
+
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
@@ -10,27 +70,19 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result. The page will instantly auto-update as you edit the component files in the `components/` directory.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎨 Customization
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To edit the content of the site:
+1. **Changing Text/Images:** Open the respective file in the `components/` directory (e.g., `components/Hero.tsx` to alter the main header).
+2. **Modifying Styles:** Global theme variables, colors, typography, and core animations are managed inside `app/globals.css`. 
+3. **Updating SEO:** Edit the `metadata` object exported from `app/layout.tsx`.
 
-## Learn More
+## 🌐 Deploy on Vercel
 
-To learn more about Next.js, take a look at the following resources:
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+For more detailed deployment steps, check out the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying).
